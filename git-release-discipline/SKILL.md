@@ -1,6 +1,6 @@
 ---
 name: git-release-discipline
-description: Manage a solo project owner's agent-assisted Git development in one local workspace, with task branches, versioned handoffs and reviewed merges into the sole production branch, release. Use for feature/fix implementation or merge/deployment preparation in deployed Git projects; not for read-only investigation or non-Git projects.
+description: Manage a solo project owner's agent-assisted Git development in one local workspace, with task branches, versioned handoffs and reviewed merges into the sole production branch, release. Use for feature/fix implementation, merge/deployment preparation, and task branch cleanup in deployed Git projects. Exclude unrelated read-only investigations and non-Git projects.
 ---
 
 # Git Release Discipline
@@ -98,6 +98,12 @@ Use the existing PR/MR process if the project has one. Otherwise review the comm
 5. Follow the repository's merge strategy; squash is a reasonable default for an independent task if no convention exists. Verify the resulting release commit/artifact before deployment, since merging may change its SHA or tree.
 
 Respect existing repository protection and CI. Do not add organizational approval machinery just to complete this solo workflow. Check whether merging triggers automatic deployment before treating a merge as a purely internal operation.
+
+## Task branch cleanup
+
+- Clean up a task branch when its latest work has been merged into `release`, the resulting release commit has passed verification, and the task has no pending work. Check the local and remote tips independently against freshly fetched `release`. For a regular merge, commit ancestry proves inclusion. For a squash or rebase, match the reviewed source tip to the resulting commit(s) on `release` using the merged PR/MR or the recorded diff and merge result.
+- Switch off the completed branch with any working changes preserved. Delete the verified local branch and, within existing authorization, its remote source branch. Account for hosting services that already deleted the source branch. Make remote deletion conditional on the tip you verified so a concurrent push is preserved.
+- Keep active, paused and acceptance-pending branches, with the reason and next action in the existing handoff. Once a month, review remaining task branches for missed cleanups. If integration is unclear or the task appears abandoned, retain the branch until its status is resolved. Age alone is insufficient grounds for deletion.
 
 ## Hotfix release and reintegration
 
