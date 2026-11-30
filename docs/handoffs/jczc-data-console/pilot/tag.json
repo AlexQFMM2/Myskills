@@ -1,0 +1,20 @@
+{
+  "table": "xmdstorage_asset_tag",
+  "title": "企业素材标签",
+  "labels": { "id": "编号", "uuid": "标识", "is_active": "有效", "last_modified": "修改时间", "company_organization_uuid": "所属企业", "name": "名称", "description": "说明", "order": "排序" },
+  "profiles": {
+    "secret": {
+      "read": ["uuid", "company_organization_uuid", "name", "description", "order"],
+      "create": ["company_organization_uuid", "name", "description", "order"],
+      "update": ["name", "description", "order"],
+      "search": ["name", "description"],
+      "filters": ["uuid", "company_organization_uuid"],
+      "relations": { "company_organization_uuid": { "table": "xmduser_organization", "value": "uuid", "label": "name", "filters": {"type": "company"} } },
+      "writers": {
+        "create": { "module": "domain/xmdstorage/XmdstorageTagCrudWriters.ts", "export": "createTag" },
+        "update": { "module": "domain/xmdstorage/XmdstorageTagCrudWriters.ts", "export": "updateTag" },
+        "delete": { "module": "domain/xmdstorage/XmdstorageTagCrudWriters.ts", "export": "deleteTag" }
+      }
+    }
+  }
+}

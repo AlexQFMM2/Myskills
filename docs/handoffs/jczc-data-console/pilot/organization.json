@@ -1,0 +1,14 @@
+{
+  "table": "xmduser_organization",
+  "title": "组织",
+  "labels": { "id": "编号", "uuid": "标识", "is_active": "有效", "last_modified": "修改时间", "name": "名称", "type": "组织类型", "parent_uuid": "上级组织" },
+  "profiles": {
+    "secret": {
+      "actions": ["list"],
+      "read": ["uuid", "name", "type", "parent_uuid"],
+      "search": ["name"],
+      "filters": ["uuid", "type", "parent_uuid"],
+      "relations": { "parent_uuid": { "table": "xmduser_organization", "value": "uuid", "label": "name" } }
+    }
+  }
+}
