@@ -16,6 +16,7 @@ Identify:
 - The one primary action available in each state.
 - Required evidence, permissions, validation, confirmation, and audit trail.
 - What belongs on the first screen versus details, history, or advanced settings.
+- Whether the role needs to bring in spreadsheet records or take selected or filtered records out in bulk. Evaluate import and export separately.
 
 If this task model is unclear, do not compensate by placing every field and endpoint action on one page.
 
@@ -37,7 +38,9 @@ If this task model is unclear, do not compensate by placing every field and endp
 
 ## Business-Friendly Input
 
-Read [references/task-oriented-admin.md](references/task-oriented-admin.md) when building forms, tables, filters, upload flows, permissions, logs, or complex configuration editors.
+When creating a business record commonly involves creating its linked system user, let authorized operators create and select that user inside the form. Consult the [task-oriented admin patterns](references/task-oriented-admin.md) for forms, in-place table editing, date filters, uploads, exports, permissions, logs, and complex editors.
+
+For operator-facing spreadsheet imports, use the standard workflow for templates, row preview, correction, and confirmed import. When rows reference local images or documents, start with a batch upload of the related files. See the [spreadsheet import workflow](references/spreadsheet-import.md).
 
 Never make ordinary operators type or edit:
 

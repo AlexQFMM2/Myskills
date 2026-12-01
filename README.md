@@ -9,6 +9,7 @@ Personal, reusable Codex skills for product design, implementation, code review,
 - `admin-ui-usability`: task-centered, safe, and understandable admin interfaces.
 - `kiss-solution-design`: simplest complete solution design without dropping necessary safeguards.
 - `ai-code-review`: evidence-based code and PR reviews with explicit scope, verified findings, impact-based priorities, and separate open questions and optional suggestions.
+- [requirements-kickoff](requirements-kickoff/SKILL.md): project kickoff from a single user-designated authoritative requirements document, with source-linked features, business flows, acceptance outcomes and open decisions.
 - `plan-governance`: external project plans and task test materials, construction-ready implementation batches, frozen specifications, progress ledgers and per-agent handoffs tracked under repository docs.
 - `docker-release-safety`: disk-space gates before container builds/releases, verified local-image reuse, and scoped artifact retention with executable helpers.
 - `git-release-discipline`: a solo owner's agent workflow with one workspace/environment, versioned handoffs and reviewed feature/fix merges into `release`, the only production deployment source.

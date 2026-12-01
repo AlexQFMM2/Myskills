@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目启动 · 需求梳理"
+  short_description: "将指定的唯一权威需求文档整理为可逐项核对的功能、流程与验收依据"
+  default_prompt: "用 $requirements-kickoff 将我指定为唯一权威来源的客户需求文档整理为项目启动需求稿。"
