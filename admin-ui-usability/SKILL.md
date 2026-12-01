@@ -54,6 +54,8 @@ Generate these values, derive them from business input, or provide a constrained
 
 Cover loading, empty, partial, error, retry, disabled, submitting, queued, processing, success, and failure states as applicable. Put validation near the field or action. Translate failures into a business-readable cause and next step. After success, refresh the relevant truth and make the resulting state visible.
 
+When an operation fails or its outcome is uncertain, use the application-error-handling skill when available for shared notifications, diagnostic copying, and recovery that preserves the operator’s work.
+
 ## Acceptance
 
 Test with the actual target role and permissions. The user must be able to find the entry, understand the state, complete the main task, confirm the result, and know the next responsible party without developer guidance. Also inspect density, scroll ownership, empty/error states, destructive flows, long content, and narrow-screen reachability.

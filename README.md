@@ -7,6 +7,7 @@ Personal, reusable Codex skills for product design, implementation, code review,
 - `maintainable-ui-engineering`: component ownership, style boundaries, design tokens, and CSS variable contracts.
 - `reference-ui-reconstruction`: evidence-based screenshot and design reconstruction.
 - `admin-ui-usability`: task-centered, safe, and understandable admin interfaces.
+- [application-error-handling](application-error-handling/SKILL.md) connects readable API errors to desktop and mobile notification cards with safe, copyable diagnostics.
 - `kiss-solution-design`: simplest complete solution design without dropping necessary safeguards.
 - `ai-code-review`: evidence-based code and PR reviews with explicit scope, verified findings, impact-based priorities, and separate open questions and optional suggestions.
 - [requirements-kickoff](requirements-kickoff/SKILL.md): project kickoff from a single user-designated authoritative requirements document, with source-linked features, business flows, acceptance outcomes and open decisions.

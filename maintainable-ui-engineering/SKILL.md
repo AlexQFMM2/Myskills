@@ -16,6 +16,8 @@ Produce UI code that remains understandable and safe to change as pages and feat
 5. Implement responsive behavior and all applicable loading, empty, error, disabled, and overflow states.
 6. Verify representative viewports and check that changing one component or page does not leak into unrelated UI.
 
+When establishing shared error feedback or connecting an API failure to a page, use the application-error-handling skill when available for the desktop and mobile notification card, copy actions, and failure routing.
+
 ## Invariants
 
 - Do not grow a monolithic page or stylesheet when sections have independent responsibilities, state, or reuse value.
