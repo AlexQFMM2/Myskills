@@ -33,6 +33,7 @@ For list pages, apply the [table, filter, and row action patterns](references/ta
 ## Actions and State
 
 - Derive available actions from an explicit state machine. Show only legal actions for the current state, and validate the transition again on the server.
+- Wire row actions such as “Set as primary contact” or “Approve” directly to the corresponding API action. Send the target ID and only the inputs that action requires. After a successful switch, refresh both the previous and new primary contact indicators.
 - Emphasize one primary action per state. Explain why unavailable actions are hidden or disabled when that information helps the operator.
 - State copy should explain both the present condition and what happens next, including the next responsible role in cross-role workflows.
 - Destructive or high-impact actions require clear confirmation, affected scope, and a reason when the business process needs one.

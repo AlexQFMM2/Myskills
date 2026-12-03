@@ -129,6 +129,14 @@ For a Git-managed release, require:
 
 Complete safe authorized preparation when a gate fails, then stop the dependent deployment and state the concrete blocker. Do not deploy first and commit/push afterward. The gate does not grant missing external-action permission or require asking again for existing authorization. An authorized restoration of an existing verified artifact previously released from `release` needs no artificial new commit and still uses the release-controlled deployment path.
 
+## Project release log
+
+Maintain `docs/releaseLog.md` in the project repository. At merge time, draft the user-visible changes since the version currently in production. Finalize one entry per successful production rollout after verifying the deployed version, including when a push triggers deployment automatically. Group tasks shipped together in one entry. Keep checkpoint pushes and pending or failed deployments in the task or deployment record.
+
+Put the newest entry first. Record the actual release time with its time zone and a stable reference to the deployed commit, tag or artifact. Describe what changed for the user. For UI work, name the screen and the interaction that improved. For example, “Staff can switch the primary contact from the contact list and immediately see which contact is selected.” Include hotfixes. For a production rollback, add a new entry naming the previous and restored versions and what users will see after the rollback. Preserve the original entries.
+
+If every push to the production branch triggers deployment, commit the verified entry through the project's documentation workflow or include it with the next authorized release change. Keep the original deployment time and version in the entry.
+
 ## Evidence and skill boundaries
 
 In the existing task/release record, report the repository, branch, base/candidate SHA, fresh upstream comparison, checkpoint/remote status, review/check results, merge target, release eligibility and blockers. After deployment record the actual deployed SHA/artifact, verification and rollback reference. Distinguish implementation complete, merged and deployed.
