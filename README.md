@@ -4,9 +4,9 @@ Personal, reusable Codex skills for product design, implementation, code review,
 
 ## Skills
 
-- `maintainable-ui-engineering`: component ownership, style boundaries, design tokens, and CSS variable contracts.
+- [maintainable-ui-engineering](maintainable-ui-engineering/SKILL.md) covers component ownership, scoped styles, design tokens, and [desktop and mobile overlay interactions](maintainable-ui-engineering/references/overlay-interactions.md).
 - `reference-ui-reconstruction`: evidence-based screenshot and design reconstruction.
-- `admin-ui-usability`: task-centered, safe, and understandable admin interfaces.
+- [admin-ui-usability](admin-ui-usability/SKILL.md) covers operational tables, image galleries, business forms, account linking, and state-dependent actions.
 - [application-error-handling](application-error-handling/SKILL.md) connects readable API errors to desktop and mobile notification cards with safe, copyable diagnostics.
 - `kiss-solution-design`: simplest complete solution design without dropping necessary safeguards.
 - `ai-code-review`: evidence-based code and PR reviews with explicit scope, verified findings, impact-based priorities, and separate open questions and optional suggestions.

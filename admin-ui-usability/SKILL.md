@@ -1,6 +1,6 @@
 ---
 name: admin-ui-usability
-description: Design, implement, or review admin panels and operational back offices for task clarity, safe state transitions, business-friendly data entry, permissions, feedback, and auditability. Use for administrator, staff, moderation, review, configuration, and operations interfaces; do not trigger for public marketing pages.
+description: Design, implement, or review admin and staff interfaces, including filterable tables, row actions, media previews, data entry, account linking, permissions, feedback, and auditability. Use for moderation, configuration, and other operational workflows.
 ---
 
 # Admin UI Usability
@@ -28,6 +28,8 @@ If this task model is unclear, do not compensate by placing every field and endp
 - Keep one main vertical scroll owner. Bound independent scrolling for a large table, report, or code/data viewer rather than nesting uncontrolled same-direction scrolling.
 - Use drawers and dialogs for focused tasks. Move long-running or multi-stage editing to a dedicated page or workspace.
 
+For list pages, apply the [table, filter, and row action patterns](references/task-oriented-admin.md#tables-filters-and-details), including the image gallery when a field contains multiple images. For overlay choice, nested pickers, and dismissal behavior across desktop and mobile, use maintainable-ui-engineering when available.
+
 ## Actions and State
 
 - Derive available actions from an explicit state machine. Show only legal actions for the current state, and validate the transition again on the server.
@@ -38,7 +40,7 @@ If this task model is unclear, do not compensate by placing every field and endp
 
 ## Business-Friendly Input
 
-When creating a business record commonly involves creating its linked system user, let authorized operators create and select that user inside the form. Consult the [task-oriented admin patterns](references/task-oriented-admin.md) for forms, in-place table editing, date filters, uploads, exports, permissions, logs, and complex editors.
+For foreign-key pickers, amount and order fields, and creating a user from a business form, follow the [form patterns](references/task-oriented-admin.md#forms-and-structured-editors). For resource selection, image specifications, replacement, and pending uploads, follow the [upload patterns](references/task-oriented-admin.md#uploads-and-long-running-work). The same reference covers permissions, exports, and audit history.
 
 For operator-facing spreadsheet imports, use the standard workflow for templates, row preview, correction, and confirmed import. When rows reference local images or documents, start with a batch upload of the related files. See the [spreadsheet import workflow](references/spreadsheet-import.md).
 
@@ -46,9 +48,11 @@ Never make ordinary operators type or edit:
 
 - Foreign keys, UUIDs, resource keys, permission keys, idempotency keys, stable codes, or internal enum values.
 - JSON, YAML, SQL, regular expressions, request bodies, templates, or database-shaped objects.
-- Raw numeric ordering values, storage paths, or minor currency units.
+- Storage paths or minor currency units.
 
 Generate these values, derive them from business input, or provide a constrained selector/editor. Advanced technical controls, when genuinely required, belong in a separately permissioned expert area with validation and risk explanation.
+
+Prefer drag or move controls for ordering. When numeric priority is a business input, label its direction and how ties are resolved.
 
 ## Feedback and Recovery
 

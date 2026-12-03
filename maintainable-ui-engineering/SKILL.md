@@ -1,6 +1,6 @@
 ---
 name: maintainable-ui-engineering
-description: Build or refactor web and app interfaces with consistent application themes, clear component ownership, scoped styles, and collision-resistant CSS variables. Use for substantial UI implementation, component extraction, design-system integration, or stylesheet architecture; do not trigger for copy-only edits or non-visual backend work.
+description: Build or refactor web and app interfaces with shared themes, clear component ownership, scoped styles, and collision-resistant CSS variables. Use for substantial UI implementation, stylesheet architecture, design-system integration, or designing, fixing, and reviewing overlay interactions such as dialogs, drawers, pickers, tooltips, and notifications on desktop and mobile.
 ---
 
 # Maintainable UI Engineering
@@ -15,6 +15,8 @@ Produce UI code that remains understandable and safe to change as pages and feat
 4. Define the smallest stable styling interface a parent needs. Keep implementation details private to the component.
 5. Implement responsive behavior and all applicable loading, empty, error, disabled, and overflow states.
 6. Verify representative viewports and check that changing one component or page does not leak into unrelated UI.
+
+When choosing, implementing, or reviewing an overlay on any screen, apply the [overlay interaction patterns](references/overlay-interactions.md). A newly opened child must appear above its parent and backdrop and accept pointer and keyboard input. Verify this through the actual nested interaction.
 
 When establishing shared error feedback or connecting an API failure to a page, use the application-error-handling skill when available for the desktop and mobile notification card, copy actions, and failure routing.
 
