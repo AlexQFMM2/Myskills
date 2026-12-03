@@ -2,6 +2,8 @@
 
 Personal, reusable Codex skills for product design, implementation, code review, and container releases.
 
+See the [release log](docs/releaseLog.md) for changes published to GitHub.
+
 ## Skills
 
 - [maintainable-ui-engineering](maintainable-ui-engineering/SKILL.md) covers component ownership, scoped styles, design tokens, and [desktop and mobile overlay interactions](maintainable-ui-engineering/references/overlay-interactions.md).
