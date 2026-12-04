@@ -8,7 +8,7 @@
 - Replace stable codes and slugs with system generation or derivation plus uniqueness validation.
 - Use date, time, range, enum, address, user, file, image, and monetary controls that match the business value.
 - Label the currency and input unit, for example “金额（元）”. Where CNY is stored in fen, convert once at the system boundary using exact decimal or integer arithmetic and reverse it on edit. Verify that 12.34 yuan saves as 1234 fen and reopens as 12.34. State and validate the permitted precision before saving.
-- Distinguish a list's viewing order from the saved order seen by customers. Prefer drag or move controls for the latter. If operators set a numeric priority, explain the actual direction beside the field (e.g. “数字越大越靠前”) and the tie-breaker.
+- Distinguish a list's viewing order from the saved order seen by customers. Prefer drag or move controls for the latter. If operators set a numeric priority, identify the actual direction and tie-breaker in the field label (e.g. “优先级（高值在前，同值按名称排序）” when those are the rules).
 - Replace nested JSON with repeatable rows, structured sections, sortable items, condition builders, or a step editor.
 - Put errors next to the responsible field and also provide a useful summary when the form is long.
 - Keep system timestamps, internal IDs, version fields, and audit columns out of ordinary edit forms.
@@ -26,7 +26,7 @@ Complex editors need completeness checks before publication, server-side validat
 ## Tables, Filters, and Details
 
 - Choose columns by decisions the operator makes, not by every available response field.
-- Group closely related values in one cell, with a prominent identifier and a quieter secondary line. Keep the gap within a group smaller than the separation between records. Put shared instructions once near the relevant control. Check spacing with several consecutive rows of realistic data.
+- Group closely related values in one cell, with a prominent identifier and a quieter secondary line. Keep the gap within a group smaller than the separation between records. Place developer-specified instructions once near the relevant control. Check spacing with several consecutive rows of realistic data.
 - Provide filters for the ways staff locate or triage these records. Typical choices include exact ID/UUID lookup, fuzzy name search, status, related user, and a business date range. Group applicable filters responsively, show active criteria, and provide a one-step reset.
 - Show the default sort field and direction and allow sorting on useful fields. Apply filters and ordering across the full authorized result set before pagination, with a stable tie-breaker. A new filter or sort starts at the first page. Returning from details restores the filters, sort, page, and scroll position.
 - Localize the entire date picker, including month and weekday names, buttons, and placeholders. For range filters, offer shortcuts suited to the work (e.g. today, last 7 days, this month, last month) alongside a custom range. Use the same business time zone and date boundaries for the list and its export.
@@ -39,7 +39,7 @@ Complex editors need completeness checks before publication, server-side validat
 
 ### Cells and row actions
 
-- In the identifier cell put ID on the first line and UUID on the quieter second line when both are available to the role. Render only available identifiers. Make each value independently clickable and keyboard-copyable. Copy its full value even if truncated, give local “已复制” feedback after success, and keep the operator on the same row.
+- In the identifier cell put ID on the first line and UUID on the quieter second line when both are available to the role. Render only available identifiers. Make each value independently clickable and keyboard-copyable. Copy its full value even if truncated, show one “已复制” popup after success, and keep the operator on the same row.
 - Render status as a compact badge with a tinted background and an explicit status label. In user cells, place the avatar on the left with nickname above phone number on the right. Reuse this layout in candidate tables and selected-user summaries. Provide an avatar fallback, distinguish an unbound phone from a restricted one, and apply role-appropriate masking at the data source.
 - For a pending review, expose both authorized actions “通过” and “驳回” directly in the row. Use visual emphasis to distinguish the primary action. For records with publication state, expose “上架” on an unpublished record or “下架” on a published record according to permissions and legal transitions. Confirm high-impact changes with the affected object and scope visible.
 

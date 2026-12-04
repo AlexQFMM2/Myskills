@@ -1,11 +1,17 @@
 ---
 name: maintainable-ui-engineering
-description: Build or refactor web and app interfaces with shared themes, clear component ownership, scoped styles, and collision-resistant CSS variables. Use for substantial UI implementation, stylesheet architecture, design-system integration, or designing, fixing, and reviewing overlay interactions such as dialogs, drawers, pickers, tooltips, and notifications on desktop and mobile.
+description: Build or refactor web and app interfaces with shared themes, clear component ownership, scoped styles, and collision-resistant CSS variables. Use for UI implementation, interface copy review, stylesheet architecture, design-system integration, or designing, fixing, and reviewing overlay interactions such as dialogs, drawers, pickers, tooltips, and notifications on desktop and mobile.
 ---
 
 # Maintainable UI Engineering
 
 Produce UI code that remains understandable and safe to change as pages and features grow. Preserve the repository's framework, styling approach, design system, and established conventions unless the task explicitly changes them.
+
+## Interface Copy
+
+On public and admin screens, add subtitles, text above headings, translated taglines, step explanations, or standing usage hints **only when the developer explicitly specifies them**. This applies in every language and at every font size. Use the interface language for labels. A request to build a section or imitate a visual style does not supply its secondary copy.
+
+For example, a requested “一站式服务流程” section with four named steps gets the heading and four step names. If the developer asks for a deadline under one step, add it there only. During review, match each added subtitle or hint to the request or the design the developer specified for reproduction. Keep field labels, accessible control names, business data, and feedback for actual errors.
 
 ## Workflow
 
