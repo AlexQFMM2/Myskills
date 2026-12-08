@@ -35,7 +35,7 @@ Do not start agents, change runtime code, deploy, commit, or push merely because
 
 Read [workspace-layout.md](references/workspace-layout.md) when establishing paths, test ownership, agent handoffs or migrating existing materials. Read [plan-template.md](references/plan-template.md) when creating or substantially revising a plan. The project container is not another checkout or Git repository.
 
-- **README.md — frozen overview**: problem/evidence, summary and links to business tasks in tasks.md, scope/non-goals, architecture, ownership, key decisions, constraints, acceptance principles, rollout/rollback and risks. Do not maintain a second detailed task specification here or record live execution results.
+- **README.md — frozen overview**: problem/evidence, summary and links to business tasks in tasks.md, scope/non-goals, architecture, ownership, key decisions, constraints, acceptance principles, rollout/rollback and risks. Use a Mermaid architecture diagram when readers need to see application boundaries, service responsibilities or external dependencies. Do not maintain a second detailed task specification here or record live execution results.
 - **tasks.md — frozen two-part implementation plan**: Part I contains the complete business tasks (requirements); Part II derives the detailed production batches from the WHOLE approved task set. It explains current/target flows, unified database/API/UI changes, exact implementation steps and executable verification scenarios. A short Output/Acceptance list or file table alone is insufficient.
 - **taskList.md — mutable batch progress ledger**: one progress unit/checkbox per execution batch, with batch ID, covered change IDs, status, blockers and evidence references. Do not create separate progress indicators for functions, business features or individual files. Exact file-level actions remain in tasks.md; batch-internal progress belongs in the handoff.
 - **docs/handoffs/<task-id>/<agent-name>.md — tracked execution and recovery record**: each participating agent maintains its own stable task file, with attributed deltas, actual changes, commands/results, failures, next action and resume conditions. Create files only for actual participants; never erase existing history or create one file per turn. Include a concise self-contained recovery summary and links to external plan/test materials. For multiple agents, use a small task handoff index pointing to their files and the current next action; do not duplicate the external ledger or another agent's narrative.
@@ -107,11 +107,15 @@ Use stable business IDs (T-001, etc.). This part is the authoritative detailed t
 
 'Abstract requirement' means business-level language, not ambiguity. For example distinguish first-time inquiry creation with required buyer details from forwarding an inquiry upstream without copying or recollecting those details. Specify what each party sees and may do, including a party acting as seller downstream and buyer upstream. Do not automatically prescribe new create/forward APIs before inspecting existing capabilities.
 
+When a kickoff brief exists, link the relevant business task to its source item and confirmed workflow. Add a state diagram or role-by-action matrix where an implementer needs to distinguish allowed transitions or data visibility.
+
 Complete the approved requirement set before deriving its implementation. Do NOT organize production as task 1 DB/API/UI/test, then task 2 DB/API/UI/test.
 
 ## tasks.md Part II — holistic implementation batches
 
 Review ALL approved Part I tasks together. Resolve shared data models, contracts, pages, conflicting requirements and reusable capabilities before defining batches. This is unified design, not concatenating per-feature file lists. A batch change may serve multiple tasks; map each task to its implementation changes AND verification scenarios so no requirement disappears during aggregation.
+
+Put module detail beside its design in tasks.md. Use a Mermaid ER diagram with the field definitions for related tables, a sequence diagram with the API contract for ordered calls or callbacks, or a data flow diagram when several modules exchange or transform data. Define a shared table or interface once in its owning section and link it from the affected business tasks. A clear contract table can stand on its own.
 
 For each applicable batch supply detailed prose/steps as well as the file inventory:
 
