@@ -2,6 +2,10 @@
 
 本仓库通过 GitHub 的 `main` 分支分发技能。以下按 GitHub 接收推送的时间倒序排列，统一使用 UTC。同次推送的技能变更合记一条，发布次数只统计含技能变更的推送。[GitHub 分支活动](https://github.com/AlexQFMM2/Myskills/activity?ref=main)
 
+## 2026-12-08 08:03:43 UTC · 需求启动与实施规划用图
+
+`requirements-kickoff` 根据项目边界、模块范围和跨角色流程选择业务图。`plan-governance` 在计划总览说明架构，在模块设计中按需补充表关系、API 时序和权限。差旅报销示例用同一笔单据演示十种图，可按项目阶段查阅。[十图示例](差旅报销系统设计图示例.md) · [版本 45b9b0f](https://github.com/AlexQFMM2/Myskills/commit/45b9b0fcb004d1f624bf13d4b44e13c0d5649d21)
+
 ## 2026-12-04 09:47:43 UTC · 界面文案与后台通知
 
 前后台界面仅在开发者明确指定时添加副标题、步骤解释和常驻提示，适用于所有语言。后台需要告知操作结果时优先弹窗一次，业务状态正常更新。打开页面、筛选、翻页及自动刷新成功时默认静默。[版本 1106ec3](https://github.com/AlexQFMM2/Myskills/commit/1106ec3c6016a26588284b2ab09bf7f5661a80b9)
