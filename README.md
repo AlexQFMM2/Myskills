@@ -1,11 +1,12 @@
 # Myskills
 
-Personal, reusable Codex skills for product design, implementation, code review, and container releases.
+Personal, reusable Codex skills for product design, implementation, code review, container releases, and interactive fiction.
 
 See the [release log](docs/releaseLog.md) for changes published to GitHub.
 
 ## Skills
 
+- [store-game](store-game/SKILL.md) hosts short Chinese interactive stories in chat. Give it a premise, then choose left or right as four story-specific variables shape the ending. Try `$store-game 来一局荒岛求生，直接开始。`
 - [maintainable-ui-engineering](maintainable-ui-engineering/SKILL.md) covers component ownership, scoped styles, design tokens, and [desktop and mobile overlay interactions](maintainable-ui-engineering/references/overlay-interactions.md).
 - `reference-ui-reconstruction`: evidence-based screenshot and design reconstruction.
 - [admin-ui-usability](admin-ui-usability/SKILL.md) covers operational tables, image galleries, business forms, account linking, and state-dependent actions.

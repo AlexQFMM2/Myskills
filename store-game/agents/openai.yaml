@@ -1,0 +1,4 @@
+interface:
+  display_name: "短篇互动小说"
+  short_description: "给一个故事背景，左右二选一，让四项属性和每次决定改变结局"
+  default_prompt: "用 $store-game 来一局短篇互动小说，你来选背景，直接发第一张牌。"
