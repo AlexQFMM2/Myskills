@@ -2,6 +2,10 @@
 
 本仓库通过 GitHub 的 `main` 分支分发技能。以下按 GitHub 接收推送的时间倒序排列，统一使用 UTC。同次推送的技能变更合记一条，发布次数只统计含技能变更的推送。[GitHub 分支活动](https://github.com/AlexQFMM2/Myskills/activity?ref=main)
 
+## 2026-12-16 09:05:27 UTC · 短篇互动小说的玩法与开场
+
+[`store-game`](../store-game/SKILL.md) 用一句角色介绍和一小段剧情带出首次选择。随机开局可体验求生、经营、恋爱、成长和探索等玩法，主线和支线都移除了悬疑解谜。选项突出玩家能争取的收益，能顺手完成的小事直接带过，不再为凑数值变化强加损失。[版本 163b5a3](https://github.com/AlexQFMM2/Myskills/commit/163b5a343814838dfc851d6dfd70ee3972412af1)
+
 ## 2026-12-16 08:44:55 UTC · 短篇互动小说的角色介绍与剧情选择
 
 [`store-game`](../store-game/SKILL.md) 在首张牌用一句话介绍玩家的身份和眼前目标。出题前交代人物关系、已知事实和选择代价，结算时核对四维变化，让人物反应和行动结果反映先前的决定。复盘时区分原文事实、推测和未交代的内容。[版本 a7fe79d](https://github.com/AlexQFMM2/Myskills/commit/a7fe79d32194142144145a581d77ce6810ffe17d)
