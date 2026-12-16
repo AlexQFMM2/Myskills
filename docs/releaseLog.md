@@ -2,6 +2,10 @@
 
 本仓库通过 GitHub 的 `main` 分支分发技能。以下按 GitHub 接收推送的时间倒序排列，统一使用 UTC。同次推送的技能变更合记一条，发布次数只统计含技能变更的推送。[GitHub 分支活动](https://github.com/AlexQFMM2/Myskills/activity?ref=main)
 
+## 2026-12-16 07:34:38 UTC · 短篇互动小说
+
+新增 [`store-game`](../store-game/SKILL.md)。玩家给出故事背景，AI 选出四个影响剧情的变量。每回合左右二选一，人物会根据当前处境和过往选择作出反应。默认一局约 10～20 次选择，可随时暂停，结局也可能提前到来。[版本 6ac654b](https://github.com/AlexQFMM2/Myskills/commit/6ac654bfa9a032026f31c6a2af67989c95dd0fd1)
+
 ## 2026-12-08 08:03:43 UTC · 需求启动与实施规划用图
 
 `requirements-kickoff` 根据项目边界、模块范围和跨角色流程选择业务图。`plan-governance` 在计划总览说明架构，在模块设计中按需补充表关系、API 时序和权限。差旅报销示例用同一笔单据演示十种图，可按项目阶段查阅。[十图示例](差旅报销系统设计图示例.md) · [版本 45b9b0f](https://github.com/AlexQFMM2/Myskills/commit/45b9b0fcb004d1f624bf13d4b44e13c0d5649d21)
