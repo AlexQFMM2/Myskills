@@ -2,6 +2,10 @@
 
 本仓库通过 GitHub 的 `main` 分支分发技能。以下按 GitHub 接收推送的时间倒序排列，统一使用 UTC。同次推送的技能变更合记一条，发布次数只统计含技能变更的推送。[GitHub 分支活动](https://github.com/AlexQFMM2/Myskills/activity?ref=main)
 
+## 2026-12-16 08:44:55 UTC · 短篇互动小说的角色介绍与剧情选择
+
+[`store-game`](../store-game/SKILL.md) 在首张牌用一句话介绍玩家的身份和眼前目标。出题前交代人物关系、已知事实和选择代价，结算时核对四维变化，让人物反应和行动结果反映先前的决定。复盘时区分原文事实、推测和未交代的内容。[版本 a7fe79d](https://github.com/AlexQFMM2/Myskills/commit/a7fe79d32194142144145a581d77ce6810ffe17d)
+
 ## 2026-12-16 07:34:38 UTC · 短篇互动小说
 
 新增 [`store-game`](../store-game/SKILL.md)。玩家给出故事背景，AI 选出四个影响剧情的变量。每回合左右二选一，人物会根据当前处境和过往选择作出反应。默认一局约 10～20 次选择，可随时暂停，结局也可能提前到来。[版本 6ac654b](https://github.com/AlexQFMM2/Myskills/commit/6ac654bfa9a032026f31c6a2af67989c95dd0fd1)
