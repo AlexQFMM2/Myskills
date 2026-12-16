@@ -2,6 +2,10 @@
 
 本仓库通过 GitHub 的 `main` 分支分发技能。以下按 GitHub 接收推送的时间倒序排列，统一使用 UTC。同次推送的技能变更合记一条，发布次数只统计含技能变更的推送。[GitHub 分支活动](https://github.com/AlexQFMM2/Myskills/activity?ref=main)
 
+## 2026-12-16 11:05:53 UTC · 短篇互动小说的自拟行动与成败判定
+
+[`store-game`](../store-game/SKILL.md) 支持在左右选择上补充做法，也可以直接提出自己的方案。询问已知情况不消耗回合。角色会根据自身利益和承诺作出回应，四项属性、手头资源和先前的决定共同影响行动能否成功。玩家能看见哪些事办成了、哪些条件仍然欠缺，结局也会保留先前选择的代价。[版本 4f0dbfb](https://github.com/AlexQFMM2/Myskills/commit/4f0dbfbb72fa5acf9b01b537f4a64162cc5b8a78)
+
 ## 2026-12-16 09:05:27 UTC · 短篇互动小说的玩法与开场
 
 [`store-game`](../store-game/SKILL.md) 用一句角色介绍和一小段剧情带出首次选择。随机开局可体验求生、经营、恋爱、成长和探索等玩法，主线和支线都移除了悬疑解谜。选项突出玩家能争取的收益，能顺手完成的小事直接带过，不再为凑数值变化强加损失。[版本 163b5a3](https://github.com/AlexQFMM2/Myskills/commit/163b5a343814838dfc851d6dfd70ee3972412af1)
