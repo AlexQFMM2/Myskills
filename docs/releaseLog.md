@@ -2,6 +2,10 @@
 
 本仓库通过 GitHub 的 `main` 分支分发技能。以下按 GitHub 接收推送的时间倒序排列，统一使用 UTC。同次推送的技能变更合记一条，发布次数只统计含技能变更的推送。[GitHub 分支活动](https://github.com/AlexQFMM2/Myskills/activity?ref=main)
 
+## 2026-12-17 03:53:17 UTC · 短篇互动小说的角色视角、两难选择与破案
+
+[`store-game`](../store-game/SKILL.md) 可以从同一故事里挑不同的人物来玩，包括英雄的搭档或争储皇子的旧友。一局围绕几件相连的大事展开，早先争取到的人手、能力和信任会改变后面的选择与结局。遇到两难时，玩家能看清眼前谁需要帮助、长远的承诺有几分把握。侦探局在揭晓前给出关键证据，留出亲自断案的机会。[版本 a88ec61](https://github.com/AlexQFMM2/Myskills/commit/a88ec618b8921a38ba01b1f0904f36522167afb8)
+
 ## 2026-12-16 11:05:53 UTC · 短篇互动小说的自拟行动与成败判定
 
 [`store-game`](../store-game/SKILL.md) 支持在左右选择上补充做法，也可以直接提出自己的方案。询问已知情况不消耗回合。角色会根据自身利益和承诺作出回应，四项属性、手头资源和先前的决定共同影响行动能否成功。玩家能看见哪些事办成了、哪些条件仍然欠缺，结局也会保留先前选择的代价。[版本 4f0dbfb](https://github.com/AlexQFMM2/Myskills/commit/4f0dbfbb72fa5acf9b01b537f4a64162cc5b8a78)
